@@ -230,8 +230,8 @@
    * for phone numbers don't find it. To change it, edit the three parts. */
   var WA_PARTS = ["973", "3630", "1047"];
   var WA_TEXT = {
-    en: "Hi Mohamed, I found Photon Production on photonpro.co and I'd like to discuss a project.",
-    ar: "مرحباً محمد، وجدت فوتون للإنتاج عبر موقع photonpro.co وأود مناقشة مشروع."
+    en: "Hi, I found Photon Production on photonpro.co and I'd like to discuss a project.",
+    ar: "مرحباً، وجدت فوتون للإنتاج عبر موقع photonpro.co وأود مناقشة مشروع."
   };
   document.querySelectorAll("[data-wa]").forEach(function (a) {
     function arm() { a.href = "https://wa.me/" + WA_PARTS.join("") + "?text=" + encodeURIComponent(WA_TEXT[LANG] || WA_TEXT.en); }
