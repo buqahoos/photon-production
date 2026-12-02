@@ -608,3 +608,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .noscript-work { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
 .noscript-work a { color: var(--text); }
 .noscript-work span { color: var(--muted); margin-inline-start: 8px; }
+
+/* WhatsApp: floating chat button on phones and tablets */
+.wa-float { display: none; }
+@media (max-width: 860px) {
+  .wa-float {
+    display: flex; align-items: center; justify-content: center;
+    position: fixed; z-index: 60; width: 56px; height: 56px; border-radius: 50%;
+    bottom: calc(18px + env(safe-area-inset-bottom, 0px)); inset-inline-end: 18px;
+    background: #25d366; color: #fff;
+    box-shadow: 0 10px 30px -6px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 255, 255, .12) inset;
+    transition: transform .25s var(--ease), opacity .25s var(--ease);
+  }
+  .wa-float svg { width: 28px; height: 28px; }
+  .wa-float:active { transform: scale(.94); }
+  /* Out of the way while the menu or a video is open */
+  .menu-open .wa-float, .no-scroll .wa-float { opacity: 0; pointer-events: none; }
+}

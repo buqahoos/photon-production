@@ -224,6 +224,22 @@
     });
   }
 
+  /* ---------- WhatsApp ----------
+   * The number is never written in the page: it is put together here and
+   * only added to the link when someone clicks, so bots scanning the site
+   * for phone numbers don't find it. To change it, edit the three parts. */
+  var WA_PARTS = ["973", "3630", "1047"];
+  var WA_TEXT = {
+    en: "Hi Mohamed, I found Photon Production on photonpro.co and I'd like to discuss a project.",
+    ar: "مرحباً محمد، وجدت فوتون للإنتاج عبر موقع photonpro.co وأود مناقشة مشروع."
+  };
+  document.querySelectorAll("[data-wa]").forEach(function (a) {
+    function arm() { a.href = "https://wa.me/" + WA_PARTS.join("") + "?text=" + encodeURIComponent(WA_TEXT[LANG] || WA_TEXT.en); }
+    a.addEventListener("pointerdown", arm);
+    a.addEventListener("focus", arm);
+    a.addEventListener("click", arm); // also covers keyboard activation
+  });
+
   /* ---------- Copy email ---------- */
   document.querySelectorAll("[data-copy]").forEach(function (btn) {
     btn.addEventListener("click", function () {
