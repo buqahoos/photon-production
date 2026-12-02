@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://photonpro.co/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photonpro.co/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://photonpro.co/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photonpro.co/"/>
+  </url>
+  <url>
+    <loc>https://photonpro.co/ar/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photonpro.co/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://photonpro.co/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photonpro.co/"/>
+  </url>
+  <url>
+    <loc>https://photonpro.co/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photonpro.co/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://photonpro.co/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photonpro.co/"/>
+  </url>
+</urlset>

@@ -603,3 +603,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   [dir="rtl"] .lightbox-close { left: 12px; }
 }
 [dir="rtl"] [data-lb-title], [dir="rtl"] .card-title { text-align: right; }   /* English titles still sit on the right */
+
+/* Plain project list for visitors and search engines without JavaScript */
+.noscript-work { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.noscript-work a { color: var(--text); }
+.noscript-work span { color: var(--muted); margin-inline-start: 8px; }
